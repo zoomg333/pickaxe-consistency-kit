@@ -1,0 +1,35 @@
+DEMO IMAGES — CC BY-NC 4.0
+==========================
+
+The six PNG files in this folder are licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+  Full terms: https://creativecommons.org/licenses/by-nc/4.0/
+
+  Attribution: ytcreator432327
+
+You are free to view, share, remix, and study these images, with attribution,
+for NON-COMMERCIAL purposes.
+
+WHY THESE DIFFER FROM THE REST OF THE REPO
+------------------------------------------
+The harness and documentation at the repository root are MIT licensed, with
+commercial use explicitly granted — see ../LICENSE. The METHOD is what is being
+given away, and it is given away completely.
+
+The red panda character is a brand asset and may become the face of a paid
+product, so it is not included in that grant. You can build a commercial
+character kit with this harness; you just cannot ship this character.
+
+ON AI IMAGES AND COPYRIGHT
+--------------------------
+The copyright status of AI-generated images is unsettled in most jurisdictions.
+This license grants whatever rights exist rather than asserting exclusive
+ownership that may not be held. It is a statement of intent about what is and
+is not being offered, not a legal conclusion.
+
+PROVENANCE
+----------
+All six images are straight harness output. None has been retouched, upscaled,
+composited, or re-rolled. pickaxe_mascot_07_jumping.png is included as a
+LABELLED FAILURE CASE, not as a quality sample — see WALKTHROUGH.md section 4.3.

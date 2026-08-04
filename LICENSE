@@ -1,0 +1,35 @@
+MIT License
+
+Copyright (c) 2026 ytcreator432327
+
+SCOPE NOTE — READ THIS FIRST. This MIT license covers the HARNESS and the
+DOCUMENTATION only: pickaxe_flux2_klein_mascot_API.json, README.md, and
+WALKTHROUGH.md.
+
+It does NOT cover the demo images in demo/. Those are licensed separately under
+CC BY-NC 4.0 — see demo/LICENSE.txt. The method is given away commercially and
+without restriction; the demo character is not.
+
+It also does NOT cover the model weights, which are not distributed here. Those
+are Apache 2.0 from their respective publishers (Black Forest Labs, Qwen /
+Alibaba Cloud) and must be obtained from those publishers. See README.md.
+
+---
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
